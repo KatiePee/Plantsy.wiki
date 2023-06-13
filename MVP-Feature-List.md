@@ -26,3 +26,6 @@ Plantsy, an E-commerce site for plants!
 
 * Logged in users can add a listing to their wishlist
 * Logged in users can remove something from their wishlist
+
+## 🛒 Orders
+* Logged in users can place an order
