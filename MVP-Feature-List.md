@@ -29,3 +29,7 @@ Plantsy, an E-commerce site for plants!
 
 ## 🛒 Orders
 * Logged in users can place an order
+
+## Bonus
+* Search bar to search for listings
+* User profile
