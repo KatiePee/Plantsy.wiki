@@ -1,3 +1,5 @@
-<img width="690" alt="Screenshot 2023-06-13 at 1 30 19 PM" src="https://github.com/KatiePee/Plantsy/assets/116468549/92f403a5-df66-4196-b95b-0bfae9155115">
-<img width="690" alt="Screenshot 2023-06-13 at 1 30 10 PM" src="https://github.com/KatiePee/Plantsy/assets/116468549/eaf78a20-ce25-43e4-a6db-fb87e105430f">
-<img width="686" alt="Screenshot 2023-06-13 at 1 29 53 PM" src="https://github.com/KatiePee/Plantsy/assets/116468549/adf7b1bd-086d-48b5-87fc-38b61f454b11">
+
+<img width="692" alt="Screenshot 2023-06-14 at 8 02 32 AM" src="https://github.com/KatiePee/Plantsy/assets/116468549/078da297-2ce4-49b0-8be5-fe56a62e1809">
+<img width="689" alt="Screenshot 2023-06-14 at 8 02 24 AM" src="https://github.com/KatiePee/Plantsy/assets/116468549/2bc244f4-9181-40d7-baf9-503f98d11f1e">
+<img width="688" alt="Screenshot 2023-06-14 at 8 02 14 AM" src="https://github.com/KatiePee/Plantsy/assets/116468549/33ae5deb-56f3-4e50-9d2d-a7946a019135">
+<img width="688" alt="Screenshot 2023-06-14 at 8 02 07 AM" src="https://github.com/KatiePee/Plantsy/assets/116468549/c536195d-b4f8-47e4-bd72-adcfeb6b96ba">
